@@ -1,0 +1,106 @@
+*{
+    margin: 0px;
+    padding: 0px;
+}
+ul{
+    border: solid 1px;
+    width: 320px;
+    background-color: navy;
+    height: 100%;
+    position: fixed;
+    padding-top: 60px;
+    list-style: none;
+}
+#name1{
+    color: beige;
+}
+#name2{
+    color: orangered;
+}
+#name1,#name2{
+    font-size: 32px;
+    font-weight: bold;
+}
+ul li{
+    border: solid 1px white;
+    width: 160px;
+    height: 50px;
+    background-color: orchid;
+    margin-left: 80px;
+    text-align: center;
+    line-height: 50px;
+    border-radius: 15px;
+    margin-bottom: 10px;
+}
+ul li a{
+    color: white;
+    font-size: 23px;
+    font-weight: bold;
+    text-decoration: none;
+}
+#home{
+    border: solid 1px hidden;
+    height: 550px;
+    padding-left: 330px;
+    background-color: gainsboro;
+}
+#text1{
+    font-size: 40px;
+    color: red;
+}
+#text2{
+    font-size: 50px;
+    color: purple;
+}
+#homepara{
+    font-size: 22px;
+}
+#bt1{
+    width: 180px;
+    height: 50px;
+    background-color: red;
+    font-size: 22px;
+    color: white;
+    font-weight: bold;
+    border-radius: 20px;
+    margin-top: 20px;
+}
+#about{
+    border: solid 1px hidden;
+    height: 600px;
+    background-color: gainsboro;
+    padding-left: 330px;
+}
+#text3{
+    font-size: 60px;
+    color: goldenrod;
+}
+#bt2{
+    width: 250px;
+    height: 60px;
+    font-size: 23px;
+    font-weight: bold;
+    background-color: brown;
+    color: gold;
+    margin-left: 20px;
+}
+#bt2:hover{
+    background-color: purple;
+}
+html{
+    scroll-behavior: smooth;
+}
+#skills{
+    border: solid 1px hidden;
+    height: 500px;
+    background-color: gainsboro;
+    padding-left: 330px;
+}
+#text4{
+    font-size: 60px;
+    color: crimson;
+}
+meter{
+    height: 30px;
+    width: 600px;
+}
